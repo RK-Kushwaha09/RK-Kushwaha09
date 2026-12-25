@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rajkumar Kushwaha 👋
 
-<!--
-**RK-Kushwaha09/RK-Kushwaha09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science & Machine Learning Intern** | B.Tech Computer Engineering @ Bhagwan Mahavir University (BMU)
 
-Here are some ideas to get you started:
+- 🔭 Currently working on **Machine Learning, Deep Learning & Data Analytics** projects
+- 🌱 Pursuing the **Advanced AI/ML/DL Course at Code Unnati**
+- 💼 **Data Science Intern** at Technetics IT Services
+- 🏆 Certified **Smart India Hackathon (SIH)** Participant
+- 📫 Reach me at: **rajkumarkushwaha3603@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** Python, SQL
+- **Data Science & ML:** NumPy, Pandas, Scikit-Learn, Matplotlib, Seaborn
+- **Deployment & Tools:** Streamlit, Flask, Jupyter Notebook, Google Colab, Git, GitHub
+
+### 📌 Featured Project
+- **Environmental Data Analysis & AQI Prediction Using ML:** Cleaned real-world environmental data, performed EDA and feature engineering, trained Linear Regression & Random Forest models (evaluated with RMSE and R²), and visualized pollution trends.
+
+### 🔗 Connect
+- [LinkedIn](https://www.linkedin.com/in/raj-kumar-kushwaha)
