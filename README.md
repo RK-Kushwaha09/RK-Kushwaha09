@@ -1,6 +1,6 @@
 # Hi, I'm Rajkumar Kushwaha 👋
 
-**Data Science & Machine Learning Intern** | B.Tech Computer Engineering @ Bhagwan Mahavir University (BMU)
+**Data Science & Machine Learning Intern at Technetics IT Services** | B.Tech Computer Engineering @ Bhagwan Mahavir University (BMU)
 
 - 🔭 Currently working on **Machine Learning, Deep Learning & Data Analytics** projects
 - 🌱 Pursuing the **Advanced AI/ML/DL Course at Code Unnati**
